@@ -1,0 +1,36 @@
+package pages
+
+import "github.com/goku-m/gemini/ui/layout"
+
+templ Error500Page() {
+@layout.Base("Server Error") {
+<section class="flex min-h-screen items-center justify-center bg-gray-50">
+    <div class="mx-auto max-w-xl px-6 text-center">
+        <p class="text-sm font-semibold uppercase tracking-widest text-red-600">
+            500 error
+        </p>
+
+        <h1 class="mt-4 text-4xl font-bold tracking-tight text-gray-900 sm:text-5xl">
+            Something went wrong
+        </h1>
+
+        <p class="mt-6 text-base leading-7 text-gray-600">
+            An unexpected error occurred on our servers.
+            We’re already looking into it.
+        </p>
+
+        <div class="mt-10 flex items-center justify-center gap-x-6">
+            <a href="/"
+                class="rounded-md bg-indigo-600 px-4 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                Return home
+            </a>
+
+            <button type="button" onclick="window.location.reload()"
+                class="text-sm font-semibold text-gray-900 hover:underline">
+                Try again<span aria-hidden="true"> →</span>
+            </button>
+        </div>
+    </div>
+</section>
+}
+}

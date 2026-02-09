@@ -1,0 +1,126 @@
+package pages
+
+import (
+"github.com/goku-m/gemini/ui/layout"
+)
+
+type ProductImageView struct {
+URL string
+Alt string
+IsPrimary bool
+}
+
+type ProductVariantView struct {
+VariantName string
+Color string
+Size string
+StockQuantity int
+}
+
+type ProductDetailView struct {
+ID string
+Name string
+Description string
+Material string
+Origin string
+CareNotes string
+Price string
+ImageURL string
+StockQuantity int
+Images []ProductImageView
+Variants []ProductVariantView
+}
+
+templ ProductDetail(p ProductDetailView) {
+@layout.Base(p.Name) {
+<div class="bg-[#f6f5f1]">
+    <div class="mx-auto w-full max-w-6xl px-4 py-10 pt-6 sm:px-6 lg:px-8">
+        <div class="rounded-2xl bg-white p-6 shadow-sm">
+            <div class="flex items-center justify-between">
+                <div class="text-xs uppercase tracking-[0.3em] text-gray-400">Product</div>
+                <a href="/" class="text-xs font-semibold uppercase tracking-[0.2em] text-gray-500 hover:text-gray-900">Back</a>
+            </div>
+            <div class="mt-6 grid grid-cols-1 gap-8 md:grid-cols-[120px_1fr_1fr]">
+                <div class="order-2 flex flex-row flex-wrap items-center justify-center gap-3 md:order-1 md:flex-col md:items-center md:gap-4">
+                    if len(p.Images) == 0 {
+                    <div class="flex h-20 w-20 items-center justify-center rounded-lg border border-gray-200 bg-white">
+                        <div class="text-xs text-gray-400">No image</div>
+                    </div>
+                    <div class="flex h-20 w-20 items-center justify-center rounded-lg border border-gray-200 bg-white">
+                        <div class="text-xs text-gray-400">No image</div>
+                    </div>
+                    } else {
+                    for _, img := range p.Images {
+                    <div class="flex h-20 w-20 items-center justify-center rounded-lg border border-gray-200 bg-white">
+                        <img src={img.URL} alt={img.Alt} class="h-16 w-16 object-cover opacity-70" />
+                    </div>
+                    }
+                    }
+                </div>
+                <div class="order-1 flex items-center justify-center md:order-2">
+                    <div class="rounded-2xl bg-gray-100 p-6">
+                        if p.ImageURL != "" {
+                        <img src={p.ImageURL} alt={p.Name} class="h-64 w-64 object-contain md:h-80 md:w-80" />
+                        } else {
+                        <div class="flex h-64 w-64 items-center justify-center text-sm text-gray-400">No image</div>
+                        }
+                    </div>
+                </div>
+                <div class="order-3">
+                    <div class="text-xl uppercase tracking-[0.25em] text-gray-900">{p.Name}</div>
+                    if p.Price != "" {
+                    <div class="mt-4 text-2xl font-semibold text-gray-900">{p.Price}</div>
+                    } else {
+                    <div class="mt-4 text-sm text-gray-500">Price N/A</div>
+                    }
+                    if p.StockQuantity >= 0 {
+                    <div class="mt-4 text-xs font-semibold uppercase tracking-[0.2em] text-emerald-600">{p.StockQuantity} in stock</div>
+                    }
+                    <div class="mt-4 flex items-center gap-2">
+                        <button class="flex h-10 w-10 items-center justify-center rounded border border-gray-200 text-lg">-</button>
+                        <input type="number" value="1" min="1" class="h-10 w-14 rounded border border-gray-200 text-center text-sm" />
+                        <button class="flex h-10 w-10 items-center justify-center rounded border border-gray-200 text-lg">+</button>
+                        <button class="ml-2 rounded bg-emerald-500 px-5 py-2 text-sm font-semibold text-white">Add To Cart</button>
+                    </div>
+                    if p.Description != "" {
+                    <div class="mt-6 text-xs uppercase tracking-[0.2em] text-gray-400">Description</div>
+                    <p class="mt-2 text-sm text-gray-600">{p.Description}</p>
+                    }
+                    if p.Material != "" || p.Origin != "" || p.CareNotes != "" {
+                    <div class="mt-6 text-xs uppercase tracking-[0.2em] text-gray-400">Details</div>
+                    <div class="mt-2 space-y-1 text-sm text-gray-600">
+                        if p.Material != "" {
+                        <div>Material: {p.Material}</div>
+                        }
+                        if p.Origin != "" {
+                        <div>Origin: {p.Origin}</div>
+                        }
+                        if p.CareNotes != "" {
+                        <div>Care: {p.CareNotes}</div>
+                        }
+                    </div>
+                    }
+                    <div class="mt-6 text-xs uppercase tracking-[0.2em] text-gray-400">Variants</div>
+                    <div class="mt-2 space-y-3">
+                        if len(p.Variants) == 0 {
+                        <div class="text-sm text-gray-500">No variants available.</div>
+                        } else {
+                        for _, v := range p.Variants {
+                        <div class="rounded-lg border border-gray-200 bg-gray-50 p-3 text-sm text-gray-700">
+                            <div class="font-semibold text-gray-900">{v.VariantName}</div>
+                            <div class="mt-2 grid grid-cols-2 gap-2 text-xs text-gray-600">
+                                <div>Color: {v.Color}</div>
+                                <div>Size: {v.Size}</div>
+                                <div>Stock: {v.StockQuantity}</div>
+                            </div>
+                        </div>
+                        }
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+}
+}

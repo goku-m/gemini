@@ -1,0 +1,94 @@
+package pages
+
+import "github.com/goku-m/gemini/ui/layout"
+
+templ CreateProduct() {
+@layout.Base("Add User") {
+<form method="POST" action="/api/products/create">
+    <div class="mb-4">
+        <label>Name</label><br />
+        <input type="text" name="name" required
+            class="bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded block w-full px-3 py-2.5 shadow-xs placeholder:text-body" />
+    </div>
+
+    <div class="mb-4">
+        <label>Slug</label><br />
+        <input type="text" name="slug" required
+            class="bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded block w-full px-3 py-2.5 shadow-xs placeholder:text-body" />
+    </div>
+
+    <div class="mb-4">
+        <label>Description</label><br />
+        <textarea name="description" rows="4"
+            class="bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-base focus:ring-brand focus:border-brand block w-full p-3.5 shadow-xs placeholder:text-body"></textarea>
+    </div>
+
+    <div class="mb-4">
+        <label>Material</label><br />
+        <input type="text" name="material"
+            class="bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded block w-full px-3 py-2.5 shadow-xs placeholder:text-body" />
+    </div>
+
+    <div class="mb-4">
+        <label>Origin</label><br />
+        <input type="text" name="origin"
+            class="bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded block w-full px-3 py-2.5 shadow-xs placeholder:text-body" />
+    </div>
+
+    <div class="mb-4">
+        <label>Care Notes</label><br />
+        <textarea name="careNotes" rows="3"
+            class="bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-base focus:ring-brand focus:border-brand block w-full p-3.5 shadow-xs placeholder:text-body"></textarea>
+    </div>
+
+    <div class="mb-4">
+        <label>Images (JSON)</label><br />
+        <textarea name="images" rows="4" placeholder='[{"url":"https://...","alt":"Front view","is_primary":true,"sort_order":1}]'
+            class="bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-base focus:ring-brand focus:border-brand block w-full p-3.5 shadow-xs placeholder:text-body"></textarea>
+    </div>
+
+    <div class="mb-4">
+        <label>Variants (JSON)</label><br />
+        <textarea name="variants" rows="4" placeholder='[{"variantName":"Default","priceCents":25000,"currency":"GHS","stockQuantity":10}]'
+            class="bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-base focus:ring-brand focus:border-brand block w-full p-3.5 shadow-xs placeholder:text-body"></textarea>
+    </div>
+
+    <div class="mb-4">
+        <label>Sort Order</label><br />
+        <input type="number" name="sortOrder" min="0" value="0"
+            class="bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded block w-full px-3 py-2.5 shadow-xs placeholder:text-body" />
+    </div>
+
+    <div class="mb-4">
+        <label>Category ID (optional)</label><br />
+        <input type="text" name="categoryId" placeholder="UUID"
+            class="bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded block w-full px-3 py-2.5 shadow-xs placeholder:text-body" />
+    </div>
+
+    <div class="mb-4">
+        <label>Active</label><br />
+        <select name="isActive"
+            class="block w-full px-3 py-2.5 bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-base focus:ring-brand focus:border-brand shadow-xs placeholder:text-body">
+            <option value="true" selected>true</option>
+            <option value="false">false</option>
+        </select>
+    </div>
+
+    <div class="mb-4">
+        <label>Featured</label><br />
+        <select name="isFeatured"
+            class="block w-full px-3 py-2.5 bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-base focus:ring-brand focus:border-brand shadow-xs placeholder:text-body">
+            <option value="false" selected>false</option>
+            <option value="true">true</option>
+        </select>
+    </div>
+
+    <button type="submit"
+        class="inline-flex items-center rounded-md bg-green-500 px-3 py-2 text-sm font-semibold text-white shadow-sm hover:bg-green-600 focus:outline-none focus:ring-2 focus:ring-green-400">
+        Create
+    </button>
+
+    <a href="/" class="ml-3">Cancel</a>
+</form>
+}
+}
