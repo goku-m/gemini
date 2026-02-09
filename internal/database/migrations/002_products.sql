@@ -139,6 +139,3 @@ CREATE INDEX idx_variants_is_active ON product_variants(is_active);
 
 
 
-
-
-

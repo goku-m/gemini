@@ -64,7 +64,7 @@ func Home(products []ProductView) templ.Component {
 				}()
 			}
 			ctx = templ.InitializeContext(ctx)
-			templ_7745c5c3_Err = templruntime.WriteString(templ_7745c5c3_Buffer, 1, "<div class=\"bg-[#f6f5f1]\"><div class=\"mx-auto w-full max-w-6xl px-4 py-10 pt-6 sm:px-6 lg:px-8\"><div id=\"default-carousel\" class=\"relative w-full z-0\"><div class=\"relative h-64 overflow-hidden rounded-base md:h-[28rem]\"><div id=\"carousel-track\" class=\"flex h-full transition-transform duration-[3000ms] ease-in-out\"><div class=\"relative min-w-full h-full\"><img src=\"https://res.cloudinary.com/dk7kt9wth/image/upload/v1770606937/ChatGPT_Image_Feb_9_2026_03_12_54_AM_k4qtqa.png\" class=\"absolute inset-0 h-full w-full object-cover\" alt=\"Slide 1\"></div><div class=\"relative min-w-full h-full\"><img src=\"https://res.cloudinary.com/dk7kt9wth/image/upload/v1770606639/ChatGPT_Image_Feb_9_2026_03_09_47_AM_eslftp.png\" class=\"absolute inset-0 h-full w-full object-cover\" alt=\"Slide 2\"></div><div class=\"relative min-w-full h-full\"><img src=\"https://placehold.co/1200x800\" class=\"absolute inset-0 h-full w-full object-cover\" alt=\"Slide 3\"></div><div class=\"relative min-w-full h-full\"><img src=\"https://placehold.co/1200x800\" class=\"absolute inset-0 h-full w-full object-cover\" alt=\"Slide 4\"></div><div class=\"relative min-w-full h-full\"><img src=\"https://placehold.co/1200x800\" class=\"absolute inset-0 h-full w-full object-cover\" alt=\"Slide 5\"></div></div></div></div><div class=\"mt-14 text-center\"><div class=\"text-xs uppercase tracking-[0.2em] text-gray-500\">Shop By Categories</div><h2 class=\"mt-2 text-2xl font-light text-gray-900\">Hand‑woven Essentials</h2></div><div id=\"products\" class=\"mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3\">")
+			templ_7745c5c3_Err = templruntime.WriteString(templ_7745c5c3_Buffer, 1, "<div class=\"bg-white\"><div id=\"default-carousel\" class=\"relative w-full z-0\"><div class=\"relative h-64 overflow-hidden rounded-base md:h-[28rem]\"><div id=\"carousel-track\" class=\"flex h-full transition-transform duration-[2000ms] ease-in-out\"><div class=\"relative min-w-full h-full\"><img src=\"https://res.cloudinary.com/dk7kt9wth/image/upload/v1770606937/ChatGPT_Image_Feb_9_2026_03_12_54_AM_k4qtqa.png\" class=\"absolute inset-0 h-full w-full object-cover\" alt=\"Slide 1\"></div><div class=\"relative min-w-full h-full\"><img src=\"https://res.cloudinary.com/dk7kt9wth/image/upload/v1770606639/ChatGPT_Image_Feb_9_2026_03_09_47_AM_eslftp.png\" class=\"absolute inset-0 h-full w-full object-cover\" alt=\"Slide 2\"></div></div></div></div><div class=\"mx-auto w-full max-w-6xl px-4 py-10 pt-6 sm:px-6 lg:px-8\"><section class=\"bg-white mt-10\"><div class=\"py-8 px-4 mx-auto max-w-screen-xl text-center lg:py-16 lg:px-12\"><h1 class=\"mb-4 text-3xl font-extrabold tracking-tight leading-none text-gray-900 md:text-5xl lg:text-6xl \">Where Tradition Meets Contemporary Style</h1><p class=\"mb-8 text-lg font-normal text-gray-500 lg:text-xl sm:px-16 xl:px-48 \">Our handwoven bags are more than accessories, they are stories of heritage, creativity, and skilled hands, reimagined for today’s confident woman.</p><div class=\"flex flex-col mb-8 lg:mb-16 space-y-4 sm:flex-row sm:justify-center sm:space-y-0 sm:space-x-4\"><a href=\"#\" class=\"inline-flex justify-center items-center py-3 px-5 text-base font-medium text-center text-white rounded-lg bg-red-700 hover:bg-red-800 focus:ring-4 focus:ring-red-300 \">View Our Collections <svg class=\"ml-2 -mr-1 w-5 h-5\" fill=\"currentColor\" viewBox=\"0 0 20 20\" xmlns=\"http://www.w3.org/2000/svg\"><path fill-rule=\"evenodd\" d=\"M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z\" clip-rule=\"evenodd\"></path></svg></a></div></div></section><div class=\"mt-14 text-center\"><div class=\"text-xs uppercase tracking-[0.2em] text-gray-500\">Shop By Categories</div><h2 class=\"mt-2 text-2xl font-light text-gray-900\">Hand‑woven Essentials</h2></div><div id=\"products\" class=\"mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3\">")
 			if templ_7745c5c3_Err != nil {
 				return templ_7745c5c3_Err
 			}
@@ -75,7 +75,7 @@ func Home(products []ProductView) templ.Component {
 				}
 			} else {
 				for _, t := range products {
-					templ_7745c5c3_Err = templruntime.WriteString(templ_7745c5c3_Buffer, 3, "<div class=\"group rounded-2xl bg-white p-4 shadow-sm transition hover:-translate-y-1 hover:shadow-md\"><div class=\"relative overflow-hidden rounded-xl bg-gray-100\">")
+					templ_7745c5c3_Err = templruntime.WriteString(templ_7745c5c3_Buffer, 3, "<div class=\"group rounded-2xl bg-white p-4  transition hover:-translate-y-1 hover:shadow-md\"><div class=\"relative overflow-hidden rounded-xl bg-gray-100\">")
 					if templ_7745c5c3_Err != nil {
 						return templ_7745c5c3_Err
 					}
@@ -87,7 +87,7 @@ func Home(products []ProductView) templ.Component {
 						var templ_7745c5c3_Var3 templ.SafeURL
 						templ_7745c5c3_Var3, templ_7745c5c3_Err = templ.JoinURLErrs(templ.URL(fmt.Sprintf("/products/%s", t.ID)))
 						if templ_7745c5c3_Err != nil {
-							return templ.Error{Err: templ_7745c5c3_Err, FileName: `ui/pages/home.templ`, Line: 88, Col: 74}
+							return templ.Error{Err: templ_7745c5c3_Err, FileName: `ui/pages/home.templ`, Line: 187, Col: 74}
 						}
 						_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString(templ.EscapeString(templ_7745c5c3_Var3))
 						if templ_7745c5c3_Err != nil {
@@ -100,7 +100,7 @@ func Home(products []ProductView) templ.Component {
 						var templ_7745c5c3_Var4 string
 						templ_7745c5c3_Var4, templ_7745c5c3_Err = templ.JoinStringErrs(t.ImageURL)
 						if templ_7745c5c3_Err != nil {
-							return templ.Error{Err: templ_7745c5c3_Err, FileName: `ui/pages/home.templ`, Line: 89, Col: 44}
+							return templ.Error{Err: templ_7745c5c3_Err, FileName: `ui/pages/home.templ`, Line: 188, Col: 44}
 						}
 						_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString(templ.EscapeString(templ_7745c5c3_Var4))
 						if templ_7745c5c3_Err != nil {
@@ -113,7 +113,7 @@ func Home(products []ProductView) templ.Component {
 						var templ_7745c5c3_Var5 string
 						templ_7745c5c3_Var5, templ_7745c5c3_Err = templ.JoinStringErrs(t.Name)
 						if templ_7745c5c3_Err != nil {
-							return templ.Error{Err: templ_7745c5c3_Err, FileName: `ui/pages/home.templ`, Line: 89, Col: 57}
+							return templ.Error{Err: templ_7745c5c3_Err, FileName: `ui/pages/home.templ`, Line: 188, Col: 57}
 						}
 						_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString(templ.EscapeString(templ_7745c5c3_Var5))
 						if templ_7745c5c3_Err != nil {
@@ -130,7 +130,7 @@ func Home(products []ProductView) templ.Component {
 						}
 					}
 					if t.IsFeatured {
-						templ_7745c5c3_Err = templruntime.WriteString(templ_7745c5c3_Buffer, 9, "<div class=\"absolute right-3 top-3 rounded-full bg-white px-2.5 py-1 text-[10px] uppercase tracking-wide text-gray-900\">Sale</div>")
+						templ_7745c5c3_Err = templruntime.WriteString(templ_7745c5c3_Buffer, 9, "<div class=\"absolute right-3 top-3 rounded-full bg-slate-400 px-2.5 py-1 text-[10px] uppercase tracking-wide text-white font-bold\">Sale</div>")
 						if templ_7745c5c3_Err != nil {
 							return templ_7745c5c3_Err
 						}
@@ -142,83 +142,60 @@ func Home(products []ProductView) templ.Component {
 					var templ_7745c5c3_Var6 templ.SafeURL
 					templ_7745c5c3_Var6, templ_7745c5c3_Err = templ.JoinURLErrs(templ.URL(fmt.Sprintf("/products/%s", t.ID)))
 					if templ_7745c5c3_Err != nil {
-						return templ.Error{Err: templ_7745c5c3_Err, FileName: `ui/pages/home.templ`, Line: 100, Col: 74}
+						return templ.Error{Err: templ_7745c5c3_Err, FileName: `ui/pages/home.templ`, Line: 199, Col: 74}
 					}
 					_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString(templ.EscapeString(templ_7745c5c3_Var6))
 					if templ_7745c5c3_Err != nil {
 						return templ_7745c5c3_Err
 					}
-					templ_7745c5c3_Err = templruntime.WriteString(templ_7745c5c3_Buffer, 11, "\" class=\"mt-2 block text-lg font-semibold text-gray-900\">")
+					templ_7745c5c3_Err = templruntime.WriteString(templ_7745c5c3_Buffer, 11, "\" class=\"mt-1 block text-md font-semibold text-gray-500\">")
 					if templ_7745c5c3_Err != nil {
 						return templ_7745c5c3_Err
 					}
 					var templ_7745c5c3_Var7 string
 					templ_7745c5c3_Var7, templ_7745c5c3_Err = templ.JoinStringErrs(t.Name)
 					if templ_7745c5c3_Err != nil {
-						return templ.Error{Err: templ_7745c5c3_Err, FileName: `ui/pages/home.templ`, Line: 101, Col: 31}
+						return templ.Error{Err: templ_7745c5c3_Err, FileName: `ui/pages/home.templ`, Line: 200, Col: 31}
 					}
 					_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString(templ.EscapeString(templ_7745c5c3_Var7))
 					if templ_7745c5c3_Err != nil {
 						return templ_7745c5c3_Err
 					}
-					templ_7745c5c3_Err = templruntime.WriteString(templ_7745c5c3_Buffer, 12, "</a> ")
+					templ_7745c5c3_Err = templruntime.WriteString(templ_7745c5c3_Buffer, 12, "</a><div class=\"mt-2 flex items-center gap-2 text-sm\">")
 					if templ_7745c5c3_Err != nil {
 						return templ_7745c5c3_Err
 					}
-					if t.Description != "" {
-						templ_7745c5c3_Err = templruntime.WriteString(templ_7745c5c3_Buffer, 13, "<div class=\"mt-2 text-sm text-gray-500 line-clamp-2\">")
+					if t.Price != "" {
+						templ_7745c5c3_Err = templruntime.WriteString(templ_7745c5c3_Buffer, 13, "<span class=\"font-bold text-lg text-slate-900\">")
 						if templ_7745c5c3_Err != nil {
 							return templ_7745c5c3_Err
 						}
 						var templ_7745c5c3_Var8 string
-						templ_7745c5c3_Var8, templ_7745c5c3_Err = templ.JoinStringErrs(t.Description)
+						templ_7745c5c3_Var8, templ_7745c5c3_Err = templ.JoinStringErrs(t.Price)
 						if templ_7745c5c3_Err != nil {
-							return templ.Error{Err: templ_7745c5c3_Err, FileName: `ui/pages/home.templ`, Line: 104, Col: 87}
+							return templ.Error{Err: templ_7745c5c3_Err, FileName: `ui/pages/home.templ`, Line: 207, Col: 79}
 						}
 						_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString(templ.EscapeString(templ_7745c5c3_Var8))
 						if templ_7745c5c3_Err != nil {
 							return templ_7745c5c3_Err
 						}
-						templ_7745c5c3_Err = templruntime.WriteString(templ_7745c5c3_Buffer, 14, "</div>")
-						if templ_7745c5c3_Err != nil {
-							return templ_7745c5c3_Err
-						}
-					}
-					templ_7745c5c3_Err = templruntime.WriteString(templ_7745c5c3_Buffer, 15, "<div class=\"mt-3 flex items-center gap-2 text-sm\">")
-					if templ_7745c5c3_Err != nil {
-						return templ_7745c5c3_Err
-					}
-					if t.Price != "" {
-						templ_7745c5c3_Err = templruntime.WriteString(templ_7745c5c3_Buffer, 16, "<span class=\"font-semibold text-gray-900\">")
-						if templ_7745c5c3_Err != nil {
-							return templ_7745c5c3_Err
-						}
-						var templ_7745c5c3_Var9 string
-						templ_7745c5c3_Var9, templ_7745c5c3_Err = templ.JoinStringErrs(t.Price)
-						if templ_7745c5c3_Err != nil {
-							return templ.Error{Err: templ_7745c5c3_Err, FileName: `ui/pages/home.templ`, Line: 108, Col: 74}
-						}
-						_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString(templ.EscapeString(templ_7745c5c3_Var9))
-						if templ_7745c5c3_Err != nil {
-							return templ_7745c5c3_Err
-						}
-						templ_7745c5c3_Err = templruntime.WriteString(templ_7745c5c3_Buffer, 17, "</span>")
+						templ_7745c5c3_Err = templruntime.WriteString(templ_7745c5c3_Buffer, 14, "</span>")
 						if templ_7745c5c3_Err != nil {
 							return templ_7745c5c3_Err
 						}
 					} else {
-						templ_7745c5c3_Err = templruntime.WriteString(templ_7745c5c3_Buffer, 18, "<span class=\"text-gray-400\">Price N/A</span>")
+						templ_7745c5c3_Err = templruntime.WriteString(templ_7745c5c3_Buffer, 15, "<span class=\"text-gray-400\">Price N/A</span>")
 						if templ_7745c5c3_Err != nil {
 							return templ_7745c5c3_Err
 						}
 					}
-					templ_7745c5c3_Err = templruntime.WriteString(templ_7745c5c3_Buffer, 19, "</div></div></div>")
+					templ_7745c5c3_Err = templruntime.WriteString(templ_7745c5c3_Buffer, 16, "</div></div></div>")
 					if templ_7745c5c3_Err != nil {
 						return templ_7745c5c3_Err
 					}
 				}
 			}
-			templ_7745c5c3_Err = templruntime.WriteString(templ_7745c5c3_Buffer, 20, "</div></div></div><script>\n    const carouselTrack = document.getElementById('carousel-track');\n    const carouselPrev = document.getElementById('carousel-prev');\n    const carouselNext = document.getElementById('carousel-next');\n    const carouselDots = Array.from(document.querySelectorAll('[data-carousel-slide-to]'));\n    let carouselIndex = 0;\n    let autoplayTimer = null;\n\n    function updateCarousel(index) {\n        if (!carouselTrack || carouselDots.length === 0) return;\n        carouselIndex = (index + carouselDots.length) % carouselDots.length;\n        carouselTrack.style.transform = `translateX(-${carouselIndex * 100}%)`;\n        carouselDots.forEach((dot, i) => {\n            dot.setAttribute('aria-current', i === carouselIndex ? 'true' : 'false');\n            dot.classList.toggle('bg-white/60', i === carouselIndex);\n            dot.classList.toggle('bg-white/40', i !== carouselIndex);\n        });\n    }\n\n    function startAutoplay() {\n        if (!carouselTrack || carouselDots.length === 0) return;\n        if (autoplayTimer) {\n            clearInterval(autoplayTimer);\n        }\n        autoplayTimer = setInterval(() => {\n            updateCarousel(carouselIndex + 1);\n        }, 6000);\n    }\n\n    function stopAutoplay() {\n        if (autoplayTimer) {\n            clearInterval(autoplayTimer);\n            autoplayTimer = null;\n        }\n    }\n\n    if (carouselPrev) {\n        carouselPrev.addEventListener('click', () => {\n            updateCarousel(carouselIndex - 1);\n            startAutoplay();\n        });\n    }\n    if (carouselNext) {\n        carouselNext.addEventListener('click', () => {\n            updateCarousel(carouselIndex + 1);\n            startAutoplay();\n        });\n    }\n    carouselDots.forEach((dot, i) => {\n        dot.addEventListener('click', () => {\n            updateCarousel(i);\n            startAutoplay();\n        });\n    });\n\n    updateCarousel(0);\n    startAutoplay();\n\n    const carouselRoot = document.getElementById('default-carousel');\n    if (carouselRoot) {\n        carouselRoot.addEventListener('mouseenter', stopAutoplay);\n        carouselRoot.addEventListener('mouseleave', startAutoplay);\n        carouselRoot.addEventListener('touchstart', stopAutoplay, { passive: true });\n        carouselRoot.addEventListener('touchend', startAutoplay, { passive: true });\n    }\n</script>")
+			templ_7745c5c3_Err = templruntime.WriteString(templ_7745c5c3_Buffer, 17, "</div><section class=\"bg-white mt-10 py-8 antialiased  md:py-16\"><div class=\"mx-auto grid max-w-screen-xl px-4 pb-8 md:grid-cols-12 lg:gap-12 lg:pb-16 xl:gap-0\"><div class=\"content-center justify-self-start md:col-span-7 md:text-start\"><h1 class=\"mb-4 text-4xl font-extrabold leading-none tracking-tight  md:max-w-2xl md:text-5xl xl:text-6xl\">Limited Time Offer!<br>Up to 25% OFF!</h1><p class=\"mb-4 max-w-2xl text-gray-500 dark:text-gray-400 md:mb-12 md:text-lg mb-3 lg:mb-5 lg:text-xl\">Don't Wait - Limited Stock at Unbeatable Prices!</p><a href=\"#\" class=\"inline-block rounded-lg bg-red-700 px-6 py-3.5 text-center font-medium text-white hover:bg-red-800 focus:outline-none focus:ring-4 focus:ring-red-300 \">Shop Now</a></div><div class=\"mt-10 md:col-span-5 md:mt-0 md:flex\"><img src=\"https://res.cloudinary.com/dk7kt9wth/image/upload/w_1000,ar_1:1,c_fill,g_auto,e_art:hokusai/v1770606937/ChatGPT_Image_Feb_9_2026_03_12_54_AM_k4qtqa.png\" alt=\"shopping illustration\"></div></div></section></div></div><script>\n    const carouselTrack = document.getElementById('carousel-track');\n    const carouselPrev = document.getElementById('carousel-prev');\n    const carouselNext = document.getElementById('carousel-next');\n    const carouselDots = Array.from(document.querySelectorAll('[data-carousel-slide-to]'));\n    const slideCount = carouselTrack ? carouselTrack.children.length : 0;\n    let carouselIndex = 0;\n    let autoplayTimer = null;\n\n    function updateCarousel(index) {\n        if (!carouselTrack || slideCount === 0) return;\n        carouselIndex = (index + slideCount) % slideCount;\n        carouselTrack.style.transform = `translateX(-${carouselIndex * 100}%)`;\n        if (carouselDots.length > 0) {\n            carouselDots.forEach((dot, i) => {\n                dot.setAttribute('aria-current', i === carouselIndex ? 'true' : 'false');\n                dot.classList.toggle('bg-white/60', i === carouselIndex);\n                dot.classList.toggle('bg-white/40', i !== carouselIndex);\n            });\n        }\n    }\n\n    function startAutoplay() {\n        if (!carouselTrack || slideCount === 0) return;\n        if (autoplayTimer) {\n            clearInterval(autoplayTimer);\n        }\n        autoplayTimer = setInterval(() => {\n            updateCarousel(carouselIndex + 1);\n        }, 6000);\n    }\n\n    function stopAutoplay() {\n        if (autoplayTimer) {\n            clearInterval(autoplayTimer);\n            autoplayTimer = null;\n        }\n    }\n\n    if (carouselPrev) {\n        carouselPrev.addEventListener('click', () => {\n            updateCarousel(carouselIndex - 1);\n            startAutoplay();\n        });\n    }\n    if (carouselNext) {\n        carouselNext.addEventListener('click', () => {\n            updateCarousel(carouselIndex + 1);\n            startAutoplay();\n        });\n    }\n    if (carouselDots.length > 0) {\n        carouselDots.forEach((dot, i) => {\n            dot.addEventListener('click', () => {\n                updateCarousel(i);\n                startAutoplay();\n            });\n        });\n    }\n\n    updateCarousel(0);\n    startAutoplay();\n\n    const carouselRoot = document.getElementById('default-carousel');\n    if (carouselRoot) {\n        carouselRoot.addEventListener('mouseenter', stopAutoplay);\n        carouselRoot.addEventListener('mouseleave', startAutoplay);\n        carouselRoot.addEventListener('touchstart', stopAutoplay, { passive: true });\n        carouselRoot.addEventListener('touchend', startAutoplay, { passive: true });\n    }\n</script>")
 			if templ_7745c5c3_Err != nil {
 				return templ_7745c5c3_Err
 			}
